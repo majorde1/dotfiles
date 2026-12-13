@@ -2,3 +2,6 @@
 	pager = diff-so-fancy | less --tabs=4 -RFX
 [pull]
 	rebase = false
+[user]
+	email = majorde@gmail.com
+	name = Matt Jorde

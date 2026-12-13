@@ -9,6 +9,18 @@ mkdir -p "$XDG_DATA_HOME"
 rm -rf "$XDG_CONFIG_HOME/alacritty"
 ln -s "$DOTFILES/alacritty" "$XDG_CONFIG_HOME/alacritty"
 
+#########
+# dunst #
+#########
+rm -rf "$XDG_CONFIG_HOME/dunst"
+ln -s "$DOTFILES/dunst" "$XDG_CONFIG_HOME/dunst"
+
+#######
+# feh #
+#######
+rm -rf "$XDG_CONFIG_HOME/feh"
+ln -s "$DOTFILES/feh" "$XDG_CONFIG_HOME/feh"
+
 ##############
 # fontconfig #
 ##############
@@ -19,7 +31,7 @@ ln -sf "$DOTFILES/fontconfig/fonts.conf" "$XDG_CONFIG_HOME/fontconfig/fonts.conf
 #########
 # fonts #
 #########
-rm -rf "$XDG_CONFIG_HOME/fonts"
+rm -rf "$XDG_DATA_HOME/fonts"
 rm -rf "$HOME/.fonts"
 ln -s "$DOTFILES/fonts" "$XDG_DATA_HOME/fonts"
 ln -s "$DOTFILES/fonts" "$HOME/.fonts"
@@ -29,6 +41,12 @@ ln -s "$DOTFILES/fonts" "$HOME/.fonts"
 #######
 rm -rf "$XDG_CONFIG_HOME/git"
 ln -s "$DOTFILES/git" "$XDG_CONFIG_HOME/git"
+
+######
+# i3 #
+######
+rm -rf "$XDG_CONFIG_HOME/i3"
+ln -s "$DOTFILES/i3" "$XDG_CONFIG_HOME/i3"
 
 ############
 # i3blocks #
@@ -62,6 +80,12 @@ ln -s "$DOTFILES/nvim/ftplugin" "$XDG_CONFIG_HOME/nvim/ftplugin"
 nvim --noplugin +PlugUpdate +qa
 
 ########
+# rofi #
+########
+rm -rf "$XDG_CONFIG_HOME/rofi"
+ln -s "$DOTFILES/rofi" "$XDG_CONFIG_HOME/rofi"
+
+########
 # sway #
 ########
 rm -rf "$XDG_CONFIG_HOME/sway"
@@ -77,11 +101,23 @@ ln -sf "$DOTFILES/tmux/tmux.conf" "$XDG_CONFIG_HOME/tmux/tmux.conf"
   && git clone https://github.com/tmux-plugins/tpm \
   "$XDG_CONFIG_HOME/tmux/plugins/tpm"
 
+#############
+# wallpaper #
+#############
+rm -rf "$XDG_CONFIG_HOME/wallpaper"
+ln -s "$DOTFILES/wallpaper" "$XDG_CONFIG_HOME/wallpaper"
+
 #######
 # X11 #
 #######
 rm -rf "$XDG_CONFIG_HOME/X11"
 ln -s "$DOTFILES/X11" "$XDG_CONFIG_HOME/X11"
+
+###########
+# zathura #
+###########
+rm -rf "$XDG_CONFIG_HOME/zathura"
+ln -s "$DOTFILES/zathura" "$XDG_CONFIG_HOME/zathura"
 
 #######
 # zsh #

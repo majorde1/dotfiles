@@ -7,6 +7,9 @@ export XDG_DATA_HOME="$XDG_CONFIG_HOME/local/share"
 # For cached files
 export XDG_CACHE_HOME="$XDG_CONFIG_HOME/cache"
 
+# SSH agent
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
+
 export EDITOR="nvim"
 export VISUAL="nvim"
 

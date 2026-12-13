@@ -1,0 +1,59 @@
+live_config_reload = true
+
+[colors]
+draw_bold_text_with_bright_colors = true
+
+[colors.bright]
+black = "#5f6368"
+blue = "#74aaff"
+cyan = "#6bdada"
+green = "#76d145"
+magenta = "#cf79e0"
+red = "#ea4335"
+white = "#f1f3f4"
+yellow = "#fcc934"
+
+[colors.normal]
+black = "#202124"
+blue = "#3b6dc0"
+cyan = "#0cbbbb"
+green = "#65a643"
+magenta = "#af4ac4"
+red = "#d93025"
+white = "#bdc1c6"
+yellow = "#fbbc04"
+
+[colors.primary]
+background = "#161616"
+foreground = "#f1f3f4"
+
+[cursor.style]
+blinking = "Off"
+shape = "Beam"
+
+[font]
+size = 12.0
+
+[font.bold]
+family = "DejaVu Sans Mono"
+style = "Bold"
+
+[font.bold_italic]
+family = "DejaVu Sans Mono"
+style = "Bold Oblique"
+
+[font.italic]
+family = "DejaVu Sans Mono"
+style = "Oblique"
+
+[font.normal]
+family = "DejaVu Sans Mono"
+style = "Book"
+
+[window]
+decorations = "none"
+opacity = 0.95
+
+[window.padding]
+x = 3
+y = 3
