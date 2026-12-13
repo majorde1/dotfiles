@@ -11,3 +11,6 @@ for index ({1..9}) alias "$index"="cd + ${index}"; unset index
 alias vim='nvim'
 
 alias google-java-format='java -jar ~/bin/jar_files/google-java-format-1.10.0-all-deps.jar'
+
+# Flatpak aliases
+alias ente='flatpak run io.ente.photos'

@@ -4,7 +4,7 @@ call plug#begin("$XDG_CONFIG_HOME/nvim/plugged")
   Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
   Plug 'junegunn/fzf.vim'
   Plug 'simnalamburt/vim-mundo'
-  Plug 'neoclide/coc.nvim'
+  Plug 'neoclide/coc.nvim', {'branch': 'release'}
   Plug 'honza/vim-snippets'
   Plug 'jez/vim-superman'
   Plug 'google/vim-maktaba'
@@ -14,7 +14,8 @@ call plug#begin("$XDG_CONFIG_HOME/nvim/plugged")
 call plug#end()
 call glaive#Install()
 
-colorscheme majorde
+" colorscheme majorde
+" colorscheme hypnos
 
 set nohlsearch
 set hidden
